@@ -68,10 +68,6 @@ const Recs = (props) => {
                 src: null
             });
 
-            if (fileInputRef.current) {
-                fileInputRef.current.value = "";
-            }
-
             setStars(0);
       
             props.setReviews((prev) => [...prev, data]);
