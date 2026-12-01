@@ -6,9 +6,18 @@ const Recs = (props) => {
     const [stars, setStars] = useState("0");
 
     const [body, setBody] = useState(() => {
-
         const today = new Date();
-        return {["stars"]: 0,["month"]: Number(today.getMonth()), ["day"]: Number(today.getDate()), ["year"]: Number(today.getFullYear())}
+        return {
+            name: "",
+            restaurant: "",
+            review: "",
+            link: "",
+            stars: 0,
+            month: Number(today.getMonth()),
+            day: Number(today.getDate()),
+            year: Number(today.getFullYear()),
+            src: null
+        }
     });
     const [result, setResult] = useState("");
 
