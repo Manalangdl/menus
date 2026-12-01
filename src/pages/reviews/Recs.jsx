@@ -30,7 +30,7 @@ const Recs = (props) => {
         formData.append("name", body.name || "");
         formData.append("restaurant", body.restaurant || "");
         formData.append("review", body.review || "");
-        formData.append("stars", body.stars || 5);
+        formData.append("stars", body.stars || 0);
         formData.append("month", Number(body.month));
         formData.append("day", Number(body.day));
         formData.append("year", Number(body.year));
@@ -53,7 +53,6 @@ const Recs = (props) => {
         if (response.ok) {
             
             setResult("Review has been Added");
-            e.target.reset();
 
             // Reset state back to defaults
             const today = new Date();
@@ -68,6 +67,11 @@ const Recs = (props) => {
                 link: "",
                 src: null
             });
+
+            if (fileInputRef.current) {
+                fileInputRef.current.value = "";
+            }
+
             setStars(0);
       
             props.setReviews((prev) => [...prev, data]);
