@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/menus/static/css/main.df0d47a8.css",
-    "main.js": "/menus/static/js/main.d6516b48.js",
+    "main.css": "/menus/static/css/main.cba09fcb.css",
+    "main.js": "/menus/static/js/main.8f36cc44.js",
     "static/media/hero1.png": "/menus/static/media/hero1.7d2de000ffbcf5b08a82.png",
     "static/media/about-h.png": "/menus/static/media/about-h.26e9e75d9d691943b0aa.png",
     "static/media/irmo.png": "/menus/static/media/irmo.857d62e44910208aa496.png",
@@ -10,18 +10,32 @@
     "static/media/on-campus.png": "/menus/static/media/on-campus.eb6528eb5ef99b511994.png",
     "static/media/rosewood.png": "/menus/static/media/rosewood.c427324b873e6f10d630.png",
     "static/media/cayce.png": "/menus/static/media/cayce.f3ef6025a4ea149df7bc.png",
+    "static/media/quesadilla.png": "/menus/static/media/quesadilla.e64b87808eb76769790c.png",
     "static/media/lasagna-hero.png": "/menus/static/media/lasagna-hero.f7c588f85684f4b078dd.png",
+    "static/media/katsu.png": "/menus/static/media/katsu.4746b624d1406b70e179.png",
     "static/media/dentsville.png": "/menus/static/media/dentsville.8005aa708bd595f1b016.png",
+    "static/media/taco.png": "/menus/static/media/taco.d281e16eee2230511e06.png",
+    "static/media/pasta-noodle.png": "/menus/static/media/pasta-noodle.6eecba91e09f39b8c77d.png",
+    "static/media/pizza.png": "/menus/static/media/pizza.06f2261a737897cd7571.png",
+    "static/media/bento.png": "/menus/static/media/bento.c4dba80a473e33c44926.png",
+    "static/media/sushi-vista.png": "/menus/static/media/sushi-vista.c9d94ae52875529a56f3.png",
+    "static/media/zesto.png": "/menus/static/media/zesto.e2eaaab1ea97dd984f6f.png",
+    "static/media/dumpling.png": "/menus/static/media/dumpling.75b3b3eebaf7ce35ed9d.png",
+    "static/media/lizards.png": "/menus/static/media/lizards.bafb4fda312406f9e3e8.png",
+    "static/media/friendlys.png": "/menus/static/media/friendlys.d2aacdcc7ec863affc70.png",
     "static/media/mofongo.png": "/menus/static/media/mofongo.6f1922dd4e0a6f98490e.png",
+    "static/media/lasagna.png": "/menus/static/media/lasagna.fde7ff7739d1dbc68372.png",
+    "static/media/macks.png": "/menus/static/media/macks.50e380463cae98e6044d.png",
+    "static/media/grouchos.png": "/menus/static/media/grouchos.8fa85f2bc00e326c644f.png",
     "static/media/bagel-circ.png": "/menus/static/media/bagel-circ.dcf8a6e890dd69584599.png",
     "static/media/ramen-circ.png": "/menus/static/media/ramen-circ.0a482f56861bcec81411.png",
     "static/media/sushi-circ.png": "/menus/static/media/sushi-circ.5765a41266de0814bd61.png",
     "index.html": "/menus/index.html",
-    "main.df0d47a8.css.map": "/menus/static/css/main.df0d47a8.css.map",
-    "main.d6516b48.js.map": "/menus/static/js/main.d6516b48.js.map"
+    "main.cba09fcb.css.map": "/menus/static/css/main.cba09fcb.css.map",
+    "main.8f36cc44.js.map": "/menus/static/js/main.8f36cc44.js.map"
   },
   "entrypoints": [
-    "static/css/main.df0d47a8.css",
-    "static/js/main.d6516b48.js"
+    "static/css/main.cba09fcb.css",
+    "static/js/main.8f36cc44.js"
   ]
 }
