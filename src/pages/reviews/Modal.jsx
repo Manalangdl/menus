@@ -1,4 +1,5 @@
 import React from 'react'
+import Adjust from './Adjust';
 
 const Modal = (props) => {
 
@@ -10,6 +11,8 @@ const Modal = (props) => {
   return (
     <div id="modal" className="flex flex-column flex-evenly">
         <div id="modal-content" className="flex flex-column flex-evenly">
+
+            <Adjust id={props.rev.id} />
     
             <button className="exit" onClick={() => { props.setReviewModal(false) }}>X</button>
 

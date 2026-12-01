@@ -61,6 +61,30 @@
     color: white;
 }
 
+#adjust{
+    position: absolute;
+    top: 8%;
+    left: 8%;
+    gap: 8px;
+    z-index: 4;
+}
+
+#adjust button{
+    background: var(--gold);
+    color: white;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    width: 100px;
+}
+
+#adjust .confirm{
+    background-color: red;
+}
+
 /* HERO */
 .hero{
     width:100%;

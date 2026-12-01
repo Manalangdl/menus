@@ -29,8 +29,8 @@ const Review = (props) => {
           <div className="review-bottom">
 
               <div className='stars'>
-                {stars.map( (star) => (
-                    <span>{star}</span>
+                {stars.map( (star, index) => (
+                    <span key={index}>{star}</span>
                 ))}
               </div>
 
