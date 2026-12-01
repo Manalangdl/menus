@@ -107,16 +107,16 @@ const Recs = (props) => {
                     <h3>Leave a Review <br/> <span>{result}</span></h3>
                     <div>
                         <label htmlFor="name">Name</label>
-                        <input type="text" id="name" name='name' onChange={handleChange} placeholder="Your name"/>
+                        <input type="text" id="name" name='name' onChange={(e) => {handleChange(e)}} placeholder="Your name"/>
 
                         <label htmlFor="link">Link</label>
-                        <input type="text" id="link" name='link' onChange={handleChange} placeholder="Restaurant link"/>
+                        <input type="text" id="link" name='link' onChange={(e) => {handleChange(e)}} placeholder="Restaurant link"/>
 
                         <label htmlFor="restaurant">Restaurant</label>
-                        <input type="text" id="restaurant" name='restaurant' onChange={handleChange} placeholder="Name of Restaurant"/>
+                        <input type="text" id="restaurant" name='restaurant' onChange={(e) => {handleChange(e)}} placeholder="Name of Restaurant"/>
 
                         <label htmlFor="review">Review</label>
-                        <textarea name='review' id="review" onChange={handleChange} placeholder="Your review..."></textarea>
+                        <textarea name='review' id="review" onChange={(e) => {handleChange(e)}} placeholder="Your review..."></textarea>
 
                         <button id="submit" type="submit">Submit Review</button>
                     </div>
