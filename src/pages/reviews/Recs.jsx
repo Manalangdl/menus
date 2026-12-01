@@ -39,7 +39,7 @@ const Recs = (props) => {
             body: formData
         })
 
-        if (response.status === 200) {
+        if (response.ok) {
             const data = await response.json();
             setResult("Review has been Added");
             e.target.reset();
