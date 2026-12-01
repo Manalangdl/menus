@@ -22,9 +22,9 @@ const Recs = (props) => {
         formData.append("restaurant", body.restaurant || "");
         formData.append("review", body.review || "");
         formData.append("stars", body.stars || 5);
-        formData.append("month", body.month);
-        formData.append("day", body.day);
-        formData.append("year", body.year);
+        formData.append("month", Number(body.month));
+        formData.append("day", Number(body.day));
+        formData.append("year", Number(body.year));
         formData.append("link", body.link || "");
 
         if (body.src) {
@@ -33,29 +33,45 @@ const Recs = (props) => {
 
         // adding the current date when review was posted here
         await console.log(body);
-
+        try {
         const response = await fetch("https://colamunchies-backend.onrender.com/api/reviews", {
-            method: "Post",
+            method: "POST",
             body: formData
         })
 
         if (response.status === 200) {
-            const newReview = await response.json();
+            const data = await response.json();
             setResult("Review has been Added");
             e.target.reset();
-            setBody(() => {
-                const today = new Date();
-                return {["stars"]: 0,["month"]: Number(today.getMonth()), ["day"]: Number(today.getDate()), ["year"]: Number(today.getFullYear())}
-            })
+
+            // Reset state back to defaults
+            const today = new Date();
+            setBody({
+                stars: 0,
+                month: Number(today.getMonth()),
+                day: Number(today.getDate()),
+                year: Number(today.getFullYear()),
+                name: "",
+                restaurant: "",
+                review: "",
+                link: "",
+                src: null
+            });
             setStars(0);
-            props.setReviews((prev) => ( [...prev, newReview] ))
+      
+            props.setReviews((prev) => [...prev, data]);
+            
         }
 
         else {
-            console.log("error: ", response);
-            setResult(response.message);
+            // Catch the 400 validation error sent by your backend
+            console.log("Server validation error:", data);
+            setResult(data.message || "Bad request - check your inputs");
         }
-
+        } catch (error) {
+            console.error("Submission error:", error);
+            setResult("Network error or server unavailable.");
+        }
         
     }
 
@@ -86,7 +102,7 @@ const Recs = (props) => {
             <div className="form flex">
 
                 <div className="form-inputs form-column mb-center">
-                    <h3>Leave a Review <h4>{result}</h4></h3>
+                    <h3>Leave a Review <br/> <span>{result}</span></h3>
                     <div>
                         <label htmlFor="name">Name</label>
                         <input type="text" id="name" name='name' onChange={handleChange} placeholder="Your name"/>
