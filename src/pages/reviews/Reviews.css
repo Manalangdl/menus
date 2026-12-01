@@ -85,7 +85,7 @@
     padding: 8px 12px;
     border: 0;
     border-radius: 8px;
-    font-size: 16px;
+    font-size: 12px;
     letter-spacing: 1.5px;
     font-weight: bold;
     width: 100px;
@@ -399,8 +399,12 @@
         font-size: 24px !important;
     }
 
+    .review-sect{
+        padding: 35px 46px 75px;
+    }
+
     .review-card{
-        height: 150px;
+        height: 380px;
     }
 
     #modal-content{
@@ -409,4 +413,21 @@
         padding: 64px 32px !important;
     }
 
+    #adjust{
+        position: fixed;
+        top: 2%;
+        left: 0%;
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-evenly;
+    }
+
+    #adjust button {
+        width: calc(100%/4);
+    }
+
+    #modal .form{
+        padding: 0 !important;
+    }
 }

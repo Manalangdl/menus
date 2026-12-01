@@ -127,7 +127,7 @@ const Recs = (props) => {
                         <label htmlFor="review">Review</label>
                         <textarea name='review' value={body.review || ""} id="review" onChange={(e) => {handleChange(e)}} placeholder="Your review..."></textarea>
 
-                        <button class="submit" type="submit">Submit Review</button>
+                        <button className="submit" type="submit">Submit Review</button>
                     </div>
                 </div>
 

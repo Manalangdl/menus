@@ -57,20 +57,20 @@ const Edit = (props) => {
             // Reset state back to defaults
             const today = new Date();
             setBody({
-                stars: 0,
+                name: props.rev.name,
+                restaurant: props.rev.restaurant,
+                review: props.rev.review,
+                link: props.rev.link,
+                stars: Number(props.rev.stars),
                 month: Number(today.getMonth()),
                 day: Number(today.getDate()),
                 year: Number(today.getFullYear()),
-                name: "",
-                restaurant: "",
-                review: "",
-                link: "",
                 src: null
             });
 
             setStars(0);
       
-            props.setReviews((prev) => [...prev, data]);
+            window.location.reload();
             
         }
 
@@ -152,7 +152,7 @@ const Edit = (props) => {
                 </div>
                 
                 <div className='flex center w-100'>
-                    <button className="submit center" type="submit">Submit Review</button>
+                    <button className="submit center" type="submit">Edit Review</button>
                 </div>
                 
 

@@ -6,7 +6,7 @@ const Pick = (props) => {
   return (
     <a href= {props.link}>
         <div>
-            <img src={mofongo} alt="Rec" />
+            <img src={props.src} alt="Rec" />
             <h3>{props.name}</h3>
         </div>
     </a>
