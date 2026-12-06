@@ -17,7 +17,7 @@ const Modal = (props) => {
     <div id="modal" className={`flex flex-column flex-evenly ${editor ? "overflow" : ""}`}>
         <div id="modal-content">
 
-            <Adjust id={props.rev.id} setEditor={SetEditor} editor={editor} />
+            <Adjust id={props.rev._id} setEditor={SetEditor} editor={editor} />
 
             <button className="exit" onClick={() => { props.setReviewModal(false) }}>X</button>
 

@@ -43,7 +43,7 @@ const Edit = (props) => {
         // adding the current date when review was posted here
         await console.log(body);
         try {
-        const response = await fetch("https://colamunchies-backend.onrender.com/api/reviews/" + props.rev.id, {
+        const response = await fetch("https://colamunchies-backend.onrender.com/api/reviews/" + props.rev._id, {
             method: "PUT",
             body: formData
         })

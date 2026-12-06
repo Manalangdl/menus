@@ -41,7 +41,7 @@ const Revs = ({reviews, setReviews}) => {
 					<Review rev = {Reviews[6]}/>
 					<Review rev = {Reviews[7]}/> */}
                     {reviews.map( (rev) => (
-                        <Review key={rev.id} rev={rev}/>
+                        <Review key={rev._id} rev={rev}/>
                     ))}
 				</div>
 				
